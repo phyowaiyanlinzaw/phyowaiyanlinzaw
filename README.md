@@ -27,6 +27,7 @@ I build full-stack and AI products — from the model, to the API, to the app pe
 | --- | --- | --- |
 | 🩺 **Mammogram AI** <br><sub>🥇 ADT MediHack 2026</sub> | AI radiology support: BI-RADS classification, abnormality detection, role-based workflows for clinicians. | AI / ML |
 | 💬 **LIFF business platform** <br><sub>🥇 LINE × MFU Hackathon 2025</sub> | Solves a real business problem inside LINE with a LIFF app. | LINE LIFF |
+| 🎓 **CareerPath** <br><sub>Senior project · in progress</sub> | One shared record of career growth for employees, team leads and HR, built for a real IT company. | React · TypeScript · Tailwind · Playwright |
 | 🧾 [**CURA AI**](https://github.com/suvarna-stack/cura-ai) | AI-assisted medical coding: web app, backend and a RAG service. | TypeScript · Spring Boot · RAG |
 | 🎬 [**FilmMend Me**](https://github.com/phyowaiyanlinzaw/filmmend-me) · [live](https://filmmend-me.web.app/) | Mood-based movie picks that explain *why* each film was chosen. iOS 26 liquid-glass UI. | Flutter · Dart · Firebase |
 | 🛵 [**Delivery ETA predictor**](https://github.com/phyowaiyanlinzaw/food-delivery-time-predictor) | Predicts food-delivery arrival time from GPS distance and order data. | Python · scikit-learn |
@@ -34,7 +35,7 @@ I build full-stack and AI products — from the model, to the API, to the app pe
 ## 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,java,kotlin,dart,react,nextjs,nodejs,spring,flutter,sklearn,postgres,supabase,redis,firebase,docker,vercel,git&perline=10" alt="TypeScript, JavaScript, Python, Java, Kotlin, Dart, React, Next.js, Node.js, Spring, Flutter, scikit-learn, PostgreSQL, Supabase, Redis, Firebase, Docker, Vercel, Git" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,java,kotlin,dart,react,nextjs,nodejs,spring,flutter,tailwind,sklearn,postgres,supabase,redis,firebase,docker,vercel,git&perline=10" alt="TypeScript, JavaScript, Python, Java, Kotlin, Dart, React, Next.js, Node.js, Spring, Flutter, scikit-learn, PostgreSQL, Supabase, Redis, Firebase, Docker, Vercel, Git" />
 </p>
 
 ## 📈 Activity
