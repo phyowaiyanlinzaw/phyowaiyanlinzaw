@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://phyowaiyanlinzaw.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=640&lines=Software+Engineering+student+%40+Mae+Fah+Luang+University;2%C3%97+national+hackathon+winner+%F0%9F%A5%87;I+build+AI+products+end+to+end" alt="Software Engineering student at Mae Fah Luang University · 2× national hackathon winner · I build AI products end to end" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=640&lines=Software+Engineering+student+%40+MFU;2%C3%97+national+hackathon+winner+%F0%9F%A5%87;I+build+AI+products+end+to+end" alt="Software Engineering student at MFU · 2× national hackathon winner · I build AI products end to end" />
   </a>
 </p>
 
